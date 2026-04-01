@@ -1,0 +1,72 @@
+{
+  "app": {
+    "name": "Binance Mercury",
+    "emergency_stop": "緊急停止",
+    "testnet_mode": "Testnet 模式",
+    "connection_lost": "連線中斷，請檢查網路...",
+    "settings": "設定",
+    "api_key": "API Key",
+    "api_secret": "API Secret",
+    "password": "密碼",
+    "save": "儲存",
+    "cancel": "取消",
+    "confirm": "確認"
+  },
+  "nav": {
+    "dashboard": "總覽",
+    "terminal": "交易",
+    "market": "行情",
+    "strategy": "策略"
+  },
+  "dashboard": {
+    "title": "帳戶總覽",
+    "total_assets": "總資產 (USDT)",
+    "daily_pnl": "今日盈虧",
+    "active_strategies": "活躍策略",
+    "open_orders": "掛單數",
+    "positions": "持倉狀態",
+    "no_connection": "尚未連接 Binance 帳戶",
+    "no_connection_hint": "請在設定中輸入 API Key"
+  },
+  "terminal": {
+    "title": "交易終端",
+    "order_form": "下單",
+    "symbol": "幣種",
+    "quantity": "數量",
+    "price": "價格",
+    "buy": "買入",
+    "sell": "賣出",
+    "order_book": "訂單簿",
+    "waiting_data": "等待市場數據..."
+  },
+  "market": {
+    "title": "市場行情",
+    "popular_pairs": "熱門幣種",
+    "waiting_data": "等待市場數據..."
+  },
+  "strategy": {
+    "title": "策略管理",
+    "grid_trading": "網格交易",
+    "grid_desc": "在設定的價格區間內自動低買高賣",
+    "rsi_bollinger": "RSI + 布林帶",
+    "rsi_desc": "均值回歸策略",
+    "macd_ema": "MACD + EMA",
+    "macd_desc": "趨勢追蹤策略",
+    "dca": "DCA 智能補倉",
+    "dca_desc": "分批買入均攤成本",
+    "configure": "設定策略"
+  },
+  "order": {
+    "confirm_title": "確認訂單",
+    "confirm_message": "確定要執行此訂單嗎？",
+    "success": "訂單已送出",
+    "failed": "訂單失敗",
+    "cancelled": "訂單已取消"
+  },
+  "errors": {
+    "network_error": "網路連線錯誤",
+    "api_error": "API 請求失敗",
+    "invalid_input": "輸入資料無效",
+    "insufficient_balance": "餘額不足"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "app": {
+    "name": "Binance Mercury",
+    "emergency_stop": "Emergency Stop",
+    "testnet_mode": "Testnet Mode",
+    "connection_lost": "Connection lost. Please check your network...",
+    "settings": "Settings",
+    "api_key": "API Key",
+    "api_secret": "API Secret",
+    "password": "Password",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "terminal": "Trading",
+    "market": "Market",
+    "strategy": "Strategy"
+  },
+  "dashboard": {
+    "title": "Account Overview",
+    "total_assets": "Total Assets (USDT)",
+    "daily_pnl": "Daily P&L",
+    "active_strategies": "Active Strategies",
+    "open_orders": "Open Orders",
+    "positions": "Positions",
+    "no_connection": "Binance account not connected",
+    "no_connection_hint": "Please enter API Key in settings"
+  },
+  "terminal": {
+    "title": "Trading Terminal",
+    "order_form": "Order",
+    "symbol": "Symbol",
+    "quantity": "Quantity",
+    "price": "Price",
+    "buy": "Buy",
+    "sell": "Sell",
+    "order_book": "Order Book",
+    "waiting_data": "Waiting for market data..."
+  },
+  "market": {
+    "title": "Market Overview",
+    "popular_pairs": "Popular Pairs",
+    "waiting_data": "Waiting for market data..."
+  },
+  "strategy": {
+    "title": "Strategy Management",
+    "grid_trading": "Grid Trading",
+    "grid_desc": "Auto buy low sell high within price range",
+    "rsi_bollinger": "RSI + Bollinger",
+    "rsi_desc": "Mean reversion strategy",
+    "macd_ema": "MACD + EMA",
+    "macd_desc": "Trend following strategy",
+    "dca": "DCA Smart Add",
+    "dca_desc": "Dollar cost averaging",
+    "configure": "Configure"
+  },
+  "order": {
+    "confirm_title": "Confirm Order",
+    "confirm_message": "Are you sure you want to place this order?",
+    "success": "Order placed",
+    "failed": "Order failed",
+    "cancelled": "Order cancelled"
+  },
+  "errors": {
+    "network_error": "Network error",
+    "api_error": "API request failed",
+    "invalid_input": "Invalid input",
+    "insufficient_balance": "Insufficient balance"
+  }
+}
